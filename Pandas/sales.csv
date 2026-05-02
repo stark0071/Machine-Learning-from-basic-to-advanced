@@ -1,0 +1,26 @@
+Date,Category,Value,Product,Sales,Region
+2025-01-01,,500,Laptop,250,North
+2025-01-02,Clothing,50,T-Shirt,150,South
+2025-01-03,Groceries,20,Apple,300,East
+2025-01-04,Electronics,1000,Smartphone,100,West
+2025-01-05,Furniture,200,Desk,,North
+2025-01-06,Clothing,75,Jacket,120,South
+2025-01-07,Electronics,250,Headphones,180,East
+2025-01-08,Groceries,15,Banana,,West
+2025-01-09,,300,Chair,150,North
+2025-01-10,Electronics,600,Tablet,220,South
+2025-01-11,Groceries,30,Orange,400,North
+2025-01-12,Furniture,150,Lamp,200,East
+2025-01-13,Electronics,800,Smartwatch,110,West
+2025-01-14,Clothing,60,Jeans,180,South
+2025-01-15,Groceries,25, ,350,East
+2025-01-16,Furniture,100,Shelf,,West
+2025-01-17,Electronics,200,Bluetooth Speaker,200,North
+2025-01-18,Groceries,18, ,450,South
+2025-01-19,Furniture,350,Couch,70,North
+2025-01-20,Electronics,700,TV,130,West
+2025-01-21,Clothing,120,Hoodie,100,East
+2025-01-22,Groceries,40, ,500,South
+2025-01-23,Furniture,250,Coffee Table,110,East
+2025-01-24,Electronics,550,Earbuds,220,North
+2025-01-25,Clothing,90,Sweater,140,West

@@ -1,0 +1,16 @@
+26-01-01 14:26:26-root-DEBUG-This is a debug message
+26-01-01 14:26:26-root-INFO-This is a info message
+26-01-01 14:26:26-root-ERROR-This is a error message
+26-01-01 14:26:26-root-WARNING-This is warning message
+26-01-01 14:26:26-root-CRITICAL-This is a critical message
+26-01-01 14:27:16-root-DEBUG-This is a debug message
+26-01-01 14:27:16-root-INFO-This is a info message
+26-01-01 14:27:16-root-ERROR-This is a error message
+26-01-01 14:27:16-root-WARNING-This is warning message
+26-01-01 14:27:16-root-CRITICAL-This is a critical message
+26-01-01 14:32:30-ipykernel.comm-ERROR-No such comm target registered: jupyter.widget.control
+26-01-01 14:32:30-Comm-WARNING-No such comm: 8c54079a-ffc4-4c8c-a619-4db5ceba970b
+26-01-01 14:32:30-Comm-DEBUG-Current comms: []
+26-01-01 14:38:55-ipykernel.comm-ERROR-No such comm target registered: jupyter.widget.control
+26-01-01 14:38:55-Comm-WARNING-No such comm: cb3935b7-a28d-45ca-8c12-ee13fcc4a0d5
+26-01-01 14:38:55-Comm-DEBUG-Current comms: []

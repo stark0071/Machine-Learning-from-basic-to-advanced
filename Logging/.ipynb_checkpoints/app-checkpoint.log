@@ -1,0 +1,5 @@
+26-01-01 14:26:26-root-DEBUG-This is a debug message
+26-01-01 14:26:26-root-INFO-This is a info message
+26-01-01 14:26:26-root-ERROR-This is a error message
+26-01-01 14:26:26-root-WARNING-This is warning message
+26-01-01 14:26:26-root-CRITICAL-This is a critical message
